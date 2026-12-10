@@ -6,6 +6,10 @@
 
 ASTA estimates how each reasoning step supports the final answer and aligns with preceding steps. It uses these signals to rank complete multimodal reasoning traces for supervised fine-tuning.
 
+![ASTA motivation: conventional curation scores the whole reasoning trace, while ASTA models the utility of individual steps through answer and history alignment.](assets/motivation.png)
+
+ASTA uses step utilities to select complete reasoning traces for training.
+
 | Stage | What it does |
 | --- | --- |
 | Collect | Extract step and answer gradient proxies with a forward pass. |
