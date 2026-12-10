@@ -1,0 +1,12 @@
+name: asta-aaai27
+channels:
+  - nvidia
+  - pytorch
+  - conda-forge
+dependencies:
+  - python=3.11.11
+  - pip
+  - cuda-toolkit=12.8
+  - pip:
+      - -r requirements.txt
+

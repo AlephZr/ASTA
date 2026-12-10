@@ -1,0 +1,15 @@
+torch==2.9.0
+transformers==4.57.3
+datasets==3.6.0
+peft==0.17.1
+trl==0.24.0
+ms-swift==3.12.1
+deepspeed==0.17.6
+flash-attn==2.8.3
+numpy==1.26.4
+scipy==1.16.3
+matplotlib==3.10.8
+Pillow==11.3.0
+evalscope==1.4.1
+vllm==0.13.0
+tqdm==4.67.1
