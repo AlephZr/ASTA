@@ -6,7 +6,7 @@
 
 ASTA estimates how each reasoning step supports the final answer and aligns with preceding steps. It uses these signals to rank complete multimodal reasoning traces for supervised fine-tuning.
 
-[![ASTA motivation and results: sample-level scoring, ASTA step-level utility, and benchmark comparisons.](assets/motivation.png)](assets/motivation.png)
+[![ASTA motivation and results: sample-level scoring, ASTA step-level utility, and benchmark comparisons.](assets/motivation-full.png)](assets/motivation-full.png)
 
 ASTA uses step utilities to select complete reasoning traces for training.
 
