@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Complete paper-aligned execution workflow for the anonymous ASTA artifact.
+# ASTA selection, training, and evaluation workflow.
 set -euo pipefail
 
 SCRIPT_DIR=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
@@ -19,7 +19,7 @@ Stages:
   train        Post-train on the selected subset with the reported LoRA recipe.
   evaluate     Generate benchmark predictions with VLMEvalKit.
   review       Optionally score saved predictions with a local judge.
-  analyze      Regenerate compact reports and the calibration figure.
+  analyze      Summarize benchmark results.
   verify       Run integrity checks and focused unit tests.
 EOF
 }
