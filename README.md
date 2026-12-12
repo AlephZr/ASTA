@@ -2,7 +2,7 @@
 
 **Answer and Step-Trajectory Alignment for Multimodal Reasoning Data Curation** · AAAI 2027
 
-[**Model weights**](https://huggingface.co/DF1024/ASTA-Qwen3-VL-2B) · [**Training data**](https://huggingface.co/datasets/DF1024/ASTA-MMathCoT-20pct) · [**Reproduction guide**](PIPELINE.md)
+[**Paper**](https://arxiv.org/abs/2605.13130) · [**Model weights**](https://huggingface.co/DF1024/ASTA-Qwen3-VL-2B) · [**Training data**](https://huggingface.co/datasets/DF1024/ASTA-MMathCoT-20pct) · [**Reproduction guide**](PIPELINE.md)
 
 ASTA estimates how each reasoning step supports the final answer and aligns with preceding steps. It uses these signals to rank complete multimodal reasoning traces for supervised fine-tuning.
 
